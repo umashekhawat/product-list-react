@@ -1,11 +1,11 @@
-import React from 'react';
-import ProductList from './ProductList';
-import './App.css';
+import React from "react";
+import ProductList from "./ProductList";
+import "./App.css";
 
 function App() {
   return (
-    <div className="app-container">
-      <h1>E-Commerce Store</h1>
+    <div className="app">
+      <h1>The Classic Collection</h1>
       <ProductList />
     </div>
   );
